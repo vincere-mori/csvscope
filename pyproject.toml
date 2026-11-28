@@ -1,0 +1,39 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "csvscope"
+version = "0.1.0"
+description = "See how pandas and DuckDB read the same CSV."
+readme = "README.md"
+requires-python = ">=3.10"
+license = "MIT"
+license-files = ["LICENSE"]
+dependencies = ["pandas>=2.2", "duckdb>=1.2"]
+keywords = ["csv", "duckdb", "pandas", "data-validation"]
+classifiers = [
+    "Environment :: Console",
+    "Programming Language :: Python :: 3",
+    "Topic :: Utilities",
+]
+
+[project.optional-dependencies]
+dev = ["pytest", "ruff", "build"]
+
+[project.scripts]
+csvscope = "csvscope.cli:main"
+
+[project.urls]
+Repository = "https://github.com/vincere-mori/csvscope"
+Issues = "https://github.com/vincere-mori/csvscope/issues"
+
+[tool.setuptools.package-data]
+csvscope = ["report.css", "report.js"]
+
+[tool.ruff]
+line-length = 100
+target-version = "py310"
+
+[tool.ruff.lint]
+select = ["E", "F", "I"]

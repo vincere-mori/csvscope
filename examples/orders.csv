@@ -1,0 +1,5 @@
+order_id,postal_code,status,shipped,quantity
+ORD-104,01001,NA,2026-10-03,4
+ORD-105,02108,paid,2026-10-04,2
+ORD-106,10001,paid,2026-10-05,3
+ORD-107,60614,,2026-10-06,1

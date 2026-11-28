@@ -1,0 +1,3 @@
+include README.ru.md
+include assets/report.png
+include examples/*.csv
